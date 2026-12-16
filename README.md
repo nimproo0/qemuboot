@@ -79,3 +79,5 @@ KVM: auto or off
 Permissions
 
 If your user lacks read/write access to /dev/kvm or raw block devices, QEMULIVE invokes sudo while preserving DISPLAY, WAYLAND_DISPLAY, and XAUTHORITY (and handles xhost if available) so the QEMU window can open under Wayland/X11.
+
+last information : I propose place it in the home directory, or create an alias pointing to the correct folder so that you can call it directly.
